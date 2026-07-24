@@ -26,7 +26,6 @@
   <tr>
     <td align="center">🎯<br><a href="#-project-overview"><b>Project Overview</b></a></td>
     <td align="center">🔄<br><a href="#-the-process--how-this-came-together"><b>The Process</b></a></td>
-    <td align="center">🗂️<br><a href="#-repository-structure"><b>Repository Structure</b></a></td>
   </tr>
   <tr>
     <td align="center">📊<br><a href="#-dataset-at-a-glance"><b>Dataset at a Glance</b></a></td>
