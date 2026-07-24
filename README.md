@@ -79,33 +79,6 @@ Twelve visualizations were built across Matplotlib, Seaborn, and Plotly — each
 
 ---
 
-## 🗂️ Repository Structure
-
-```text
-📦 Corporate-AI-Adoption-Analysis
-│
-├── 📁 data
-│   └── corporate_ai_adoption.csv
-│
-├── 📁 notebooks
-│   └── Corporate_AI_Adoption_Analysis.ipynb
-│
-├── 📁 visualizations
-│   ├── adoption_trend.png
-│   ├── industry_analysis.png
-│   ├── investment_analysis.png
-│   ├── workforce_impact.png
-│   └── correlation_heatmap.png
-│
-├── 📁 reports
-│   └── Corporate_AI_Adoption_Report.pdf
-│
-├── 📄 README.md
-└── 📄 requirements.txt]
-```
-
----
-
 ## 📊 Dataset at a Glance
 
 | Metric | Value |
