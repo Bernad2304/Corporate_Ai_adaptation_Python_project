@@ -11,7 +11,6 @@
 <img src="https://img.shields.io/badge/Matplotlib-Plotting-11557c">
 <img src="https://img.shields.io/badge/Seaborn-Statistical%20Viz-4C72B0">
 <img src="https://img.shields.io/badge/Plotly-Interactive-3F4F75?logo=plotly&logoColor=white">
-<img src="https://img.shields.io/badge/Status-Complete-success">
 <img src="https://komarev.com/ghpvc/?username=Bernad2304&label=Repo%20Views&color=blueviolet&style=flat">
 
 </div>
