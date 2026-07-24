@@ -101,7 +101,8 @@ Twelve visualizations were built across Matplotlib, Seaborn, and Plotly — each
 │   └── Corporate_AI_Adoption_Report.pdf
 │
 ├── 📄 README.md
-└── 📄 requirements.txt
+└── 📄 requirements.txt]
+```
 
 ---
 
