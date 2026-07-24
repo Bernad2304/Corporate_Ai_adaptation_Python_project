@@ -1,30 +1,18 @@
 <h1 align="center">🤖 Corporate AI Adoption Analysis</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F7&center=true&vCenter=true&width=700&lines=200%2C000+Rows+%7C+13+Columns+%7C+2015-2035;Cleaned+%E2%86%92+Explored+%E2%86%92+Visualized+%E2%86%92+Reported;Python+%7C+Pandas+%7C+NumPy+%7C+Matplotlib+%7C+Seaborn+%7C+Plotly" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F7&center=true&vCenter=true&width=700&lines=200%2C000+Rows+%7C+13+Columns+%7C+2015-2035;Cleaned+%E2%86%92+Explored+%E2%86%92+Visualized+%E2%86%92+Reported;Pandas+%2B+NumPy+%2B+Matplotlib+%2B+Seaborn+%2B+Plotly" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/NumPy-Data%20Processing-013243?logo=numpy&logoColor=white">
   <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C">
-  <img src="https://img.shields.io/badge/Seaborn-Statistical%20Visualization-4C72B0">
-  <img src="https://img.shields.io/badge/Plotly-Interactive%20Analytics-3F4F75?logo=plotly&logoColor=white">
-  <img src="https://img.shields.io/badge/Status-Complete-2EA44F">
+  <img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0">
+  <img src="https://img.shields.io/badge/Plotly-Interactive-3F4F75?logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Complete-success">
 </p>
-
----
-
-<div align="center">
-
-### 📊 From Raw Corporate Data to Actionable AI Insights
-
-**200,000+ Records** • **13 Variables** • **2015–2035**
-
-An end-to-end exploratory data analysis project investigating **corporate AI adoption, investment patterns, workforce impact, industry trends, and future adoption outlook** using Python's data analytics ecosystem.
-
-</div>
 
 ---
 
@@ -34,397 +22,28 @@ An end-to-end exploratory data analysis project investigating **corporate AI ado
 
 ## 🗺️ Table of Contents
 
-|                                                     |                                                                               |                                                    |
-| :-------------------------------------------------: | :---------------------------------------------------------------------------: | :------------------------------------------------: |
-|      🎯 [Project Overview](#-project-overview)      |            🔄 [The Process](#-the-process--how-this-came-together)            | 🗂️ [Repository Structure](#-repository-structure) |
-|   📊 [Dataset at a Glance](#-dataset-at-a-glance)   |              🧭 [Methodology](#-methodology--section-by-section)              |          💡 [Key Insights](#-key-insights)         |
-| 🔥 [Correlation Deep-Dive](#-correlation-deep-dive) | 🏢 [Business Intelligence & Outlook](#-business-intelligence--future-outlook) |        📸 [Visual Gallery](#-visual-gallery)       |
-|        🧠 [Skills Applied](#-skills-applied)        |                           🚀 [About Me](#-about-me)                           |         📫 [Let's Connect](#-lets-connect)         |
-
-</div>
-
----
-
-## 🎯 Project Overview
-
-The rapid adoption of Artificial Intelligence is transforming how organizations operate, invest, and manage their workforce.
-
-This project analyzes a large-scale corporate dataset to understand:
-
-* 🤖 **AI adoption trends** across industries and organizations
-* 💰 **AI investment and spending patterns**
-* 👥 **Workforce impact and job displacement**
-* 📈 **Revenue and productivity changes associated with AI**
-* 🏢 **Industry-level differences in AI adoption**
-* 🌍 **Geographic patterns in AI implementation**
-* 🔮 **Future AI adoption trends through 2035**
-
-The objective is to transform raw corporate data into **clear, data-driven insights** that can support strategic business decision-making.
-
----
-
-## 🔄 The Process — How This Came Together
-
-```text
-        ┌──────────────────────┐
-        │    📁 Raw Dataset    │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ 🧹 Data Cleaning     │
-        │ Missing Values       │
-        │ Duplicates           │
-        │ Data Types           │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ 🔍 Exploratory       │
-        │    Data Analysis     │
-        │ Trends & Distributions│
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ 📊 Data Visualization│
-        │ Static + Interactive │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ 🔥 Correlation       │
-        │ & Relationship       │
-        │ Analysis             │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ 💡 Business Insights │
-        │ & Future Outlook     │
-        └──────────────────────┘
-```
-
----
-
-## 🗂️ Repository Structure
-
-```text
-📦 Corporate-AI-Adoption-Analysis
-│
-├── 📁 data
-│   └── corporate_ai_adoption.csv
-│
-├── 📁 notebooks
-│   └── Corporate_AI_Adoption_Analysis.ipynb
-│
-├── 📁 visualizations
-│   ├── adoption_trend.png
-│   ├── industry_analysis.png
-│   ├── investment_analysis.png
-│   ├── workforce_impact.png
-│   └── correlation_heatmap.png
-│
-├── 📁 reports
-│   └── Corporate_AI_Adoption_Report.pdf
-│
-├── 📄 README.md
-└── 📄 requirements.txt
-```
-
----
-
-## 📊 Dataset at a Glance
-
-| Metric              |                          Value |
-| :------------------ | -----------------------------: |
-| 📌 Total Records    |                   **200,000+** |
-| 📌 Total Variables  |                         **13** |
-| 📅 Time Period      |                  **2015–2035** |
-| 🤖 Primary Domain   |      **Corporate AI Adoption** |
-| 🏢 Business Scope   | **Organizations & Industries** |
-| 🌍 Geographic Scope |      **Global / Multi-Region** |
-| 🐍 Primary Language |                     **Python** |
-
-### 🔑 Core Analytical Dimensions
-
-The analysis focuses on relationships between:
-
-```text
-AI Adoption
-     │
-     ├── 💰 Investment
-     ├── 📈 Revenue Growth
-     ├── ⚡ Productivity
-     ├── 👥 Workforce Impact
-     ├── 🏢 Industry
-     ├── 🌍 Geography
-     └── 📅 Time
-```
-
----
-
-## 🧭 Methodology — Section by Section
-
-### 01 │ 🧹 Data Preparation
-
-The dataset was prepared using **Pandas** and **NumPy**.
-
-Key steps included:
-
-* Dataset structure inspection
-* Missing-value detection
-* Duplicate record analysis
-* Data-type validation
-* Column-level profiling
-* Statistical summary
-* Data consistency checks
-
----
-
-### 02 │ 🔍 Exploratory Data Analysis
-
-The exploratory phase focused on identifying:
-
-* Overall AI adoption trends
-* Industry-level adoption differences
-* Investment behavior
-* Workforce impact
-* Revenue and productivity patterns
-* Geographic variations
-* Year-over-year changes
-
----
-
-### 03 │ 📊 Data Visualization
-
-Multiple visualization techniques were used to communicate analytical findings.
-
-**Tools & Techniques:**
-
-| Library           | Application                        |
-| :---------------- | :--------------------------------- |
-| 🐼 **Pandas**     | Data manipulation & aggregation    |
-| 🔢 **NumPy**      | Numerical operations               |
-| 📊 **Matplotlib** | Statistical & analytical charts    |
-| 🎨 **Seaborn**    | Advanced statistical visualization |
-| 📈 **Plotly**     | Interactive visual exploration     |
-
----
-
-### 04 │ 🔥 Correlation Analysis
-
-Correlation analysis was performed to investigate relationships between numerical variables.
-
-The analysis explored whether AI adoption is associated with changes in:
-
-* 💰 Investment
-* 📈 Revenue
-* ⚡ Productivity
-* 👥 Workforce metrics
-
-> ⚠️ **Note:** Correlation indicates statistical association and does not necessarily imply causation.
-
----
-
-## 💡 Key Insights
-
-> 📌 **AI Adoption:** AI adoption patterns vary significantly across industries and organizational segments.
-
-> 📌 **Investment:** Organizations with higher AI investment levels demonstrate different adoption and performance patterns.
-
-> 📌 **Productivity:** AI implementation can be associated with measurable changes in operational productivity.
-
-> 📌 **Workforce:** AI adoption creates a complex relationship between automation, workforce displacement, and emerging opportunities.
-
-> 📌 **Industry:** Technology-intensive industries tend to demonstrate stronger AI integration compared with traditionally slower-adopting sectors.
-
-> 📌 **Future Outlook:** The long-term dataset horizon provides an opportunity to examine potential AI adoption trajectories through 2035.
-
----
-
-## 🔥 Correlation Deep-Dive
-
-The correlation analysis provides a quantitative view of how key business variables interact.
-
-```text
-             AI Adoption
-                  │
-       ┌──────────┼──────────┐
-       │          │          │
-       ▼          ▼          ▼
-   Investment  Productivity  Revenue
-       │          │          │
-       └──────────┼──────────┘
-                  │
-                  ▼
-           Workforce Impact
-```
-
-### 📌 Analytical Questions
-
-The analysis investigates questions such as:
-
-* Does higher AI investment correspond to higher adoption?
-* Is AI adoption associated with increased productivity?
-* How does AI adoption relate to revenue growth?
-* Which industries show the strongest AI integration?
-* Is workforce displacement more prominent in highly automated industries?
-
----
-
-## 🏢 Business Intelligence & Future Outlook
-
-The analysis provides several potential business implications.
-
-### 🎯 Strategic Implications
-
-**1. AI Investment Strategy**
-
-Organizations should evaluate AI investment not only by spending volume but also by measurable business outcomes.
-
-**2. Workforce Transformation**
-
-Companies adopting AI should prioritize workforce reskilling and role transformation alongside automation initiatives.
-
-**3. Industry Benchmarking**
-
-Organizations can compare their AI adoption levels against industry peers to identify potential competitive gaps.
-
-**4. Productivity Optimization**
-
-AI adoption should be evaluated based on its contribution to operational efficiency, productivity, and long-term performance.
-
-**5. Future Readiness**
-
-Organizations that establish scalable AI capabilities early may be better positioned to respond to future technological shifts.
-
----
-
-## 📸 Visual Gallery
-
-### 📈 AI Adoption Trends
-
-> *Visualizing adoption patterns across the analyzed time period.*
-
-![AI Adoption Trend](visualizations/adoption_trend.png)
-
----
-
-### 🏢 Industry-Level Analysis
-
-> *Comparing AI adoption and implementation across industries.*
-
-![Industry Analysis](visualizations/industry_analysis.png)
-
----
-
-### 💰 AI Investment Analysis
-
-> *Exploring corporate AI investment patterns and spending behavior.*
-
-![Investment Analysis](visualizations/investment_analysis.png)
-
----
-
-### 👥 Workforce Impact
-
-> *Analyzing the relationship between AI adoption and workforce changes.*
-
-![Workforce Impact](visualizations/workforce_impact.png)
-
----
-
-### 🔥 Correlation Heatmap
-
-> *Examining relationships among key numerical variables.*
-
-![Correlation Heatmap](visualizations/correlation_heatmap.png)
-
----
-
-## 🧠 Skills Applied
-
-### 🐍 Programming & Data Analysis
-
-```text
-Python
-│
-├── Pandas
-│   ├── Data Cleaning
-│   ├── Data Transformation
-│   └── Aggregation
-│
-├── NumPy
-│   └── Numerical Analysis
-│
-├── Matplotlib
-│   └── Data Visualization
-│
-├── Seaborn
-│   └── Statistical Visualization
-│
-└── Plotly
-    └── Interactive Visualization
-```
-
-### 📊 Analytical Skills
-
-* Exploratory Data Analysis (EDA)
-* Data Cleaning & Preprocessing
-* Descriptive Statistics
-* Correlation Analysis
-* Trend Analysis
-* Grouped Aggregation
-* Data Visualization
-* Business Insight Generation
-* Data Storytelling
-
----
-
-## 🚀 About Me
-
-Hi! I'm **Meckenzi**, an aspiring **Data Analyst** focused on transforming raw data into meaningful business insights.
-
-I'm currently developing my skills across:
-
-```text
-📊 Excel
-🗄️ SQL
-🐍 Python
-📈 Power BI
-📉 Tableau
-🧮 DAX
-🤖 AI & Data Analytics
-```
-
-My goal is to combine **analytical thinking, business understanding, and modern data technologies** to solve real-world business problems.
-
----
-
-## 📫 Let's Connect
-
-I'm always interested in connecting with fellow data enthusiasts, analysts, and professionals working in **Data Analytics, Business Intelligence, Finance Analytics, and AI**.
-
-<p align="center">
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white">
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### ⭐ If you found this project useful, consider giving it a star!
-
-**Built with 🐍 Python • 📊 Data • 💡 Curiosity**
+<table>
+  <tr>
+    <td align="center">🎯<br><a href="#-project-overview"><b>Project Overview</b></a></td>
+    <td align="center">🔄<br><a href="#-the-process--how-this-came-together"><b>The Process</b></a></td>
+    <td align="center">🗂️<br><a href="#-repository-structure"><b>Repository Structure</b></a></td>
+  </tr>
+  <tr>
+    <td align="center">📊<br><a href="#-dataset-at-a-glance"><b>Dataset at a Glance</b></a></td>
+    <td align="center">🧭<br><a href="#-methodology--section-by-section"><b>Methodology</b></a></td>
+    <td align="center">💡<br><a href="#-key-insights"><b>Key Insights</b></a></td>
+  </tr>
+  <tr>
+    <td align="center">🔥<br><a href="#-correlation-deep-dive"><b>Correlation Deep-Dive</b></a></td>
+    <td align="center">🏢<br><a href="#-business-intelligence--future-outlook"><b>Business Intelligence & Outlook</b></a></td>
+    <td align="center">📸<br><a href="#-visual-gallery"><b>Visual Gallery</b></a></td>
+  </tr>
+  <tr>
+    <td align="center">🧠<br><a href="#-skills-applied"><b>Skills Applied</b></a></td>
+    <td align="center">🚀<br><a href="#-about-me"><b>About Me</b></a></td>
+    <td align="center">📫<br><a href="#-lets-connect"><b>Let's Connect</b></a></td>
+  </tr>
+</table>
 
 </div>
 
