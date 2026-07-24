@@ -15,3 +15,46 @@
 ---
 
 ## 🚀 The Journey — From Raw CSV to Insight
+Every step was verified against the **real 200,000-row dataset** — no assumptions, no skipped checks. Even caught a data-integrity issue (`company_id` doesn't map to real companies) that an automated profiling tool missed entirely.
+
+## 💡 Key Insights — In One Line Each
+- ⏳ **Time beats industry** — adoption nearly *doubles* from historical to projected years, across every sector
+- 🏭 **Industries barely differ** — average adoption sits tightly between 0.52–0.53 across all 10 sectors
+- 💸 **Investment ≠ guaranteed ROI** — correlation of only 0.67 with revenue impact; returns range from -1.84x to +8.99x
+- 🔗 **Metrics move in lockstep** — automation, productivity, maturity & deployment all correlate 0.90+ with adoption
+- 🕵️ **Hidden data flaw found** — `company_id` repeats but isn't a real company key, caught by manual inspection
+
+## 🧠 Skills Applied
+`Data Cleaning` `Feature Engineering` `EDA` `Correlation Analysis` `Pivot Tables` `Data Visualization` `Statistical Reasoning` `Data Quality Auditing`
+
+## 📚 Skills Sharpened Along the Way
+- Writing **vectorized Pandas/NumPy** logic instead of loops
+- Layering **Seaborn on top of Matplotlib** for polished statistical charts
+- Building **interactive Plotly** visuals for deeper exploration
+- Spotting **synthetic-data red flags** (future years, unreliable ID columns) without being told
+
+## 📸 Visual Highlights
+
+<p align="center">
+  <img src="./images/chart_06_line_adoption_year.png" width="420">
+  <img src="./images/chart_08_heatmap_corr.png" width="420">
+</p>
+<p align="center">
+  <img src="./images/chart_07_multiline_industry.png" width="420">
+  <img src="./images/chart_10_scatter_invest_revenue.png" width="420">
+</p>
+
+*(Full set of 11 charts inside [`/images`](./images) — interactive Plotly chart lives inside the notebook)*
+
+## 👋 About Me
+
+I'm **Bernad** — transitioning from medical billing into data analytics, one project at a time. Math background, hands-on learner, and someone who'd rather understand *why* a line of code works than just copy-paste it.
+
+**My approach:** clean before I visualize, question the data before I trust it, and explain my logic like I'm teaching it to someone else — because that's how I actually learn it myself.
+
+**Where I'm headed:** landing an entry-level Data/BI Analyst role, building a portfolio that shows real judgment, not just tool familiarity.
+
+📫 Connect: [GitHub](https://github.com/Bernad2304) · [LinkedIn](https://www.linkedin.com/in/bernad-meckenzi-s)
+
+---
+<p align="center">⭐ If this project helped you understand a real EDA workflow, drop a star!</p>
