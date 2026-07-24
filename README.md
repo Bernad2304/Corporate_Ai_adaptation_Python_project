@@ -26,8 +26,6 @@
   <tr>
     <td align="center">🎯<br><a href="#-project-overview"><b>Project Overview</b></a></td>
     <td align="center">🔄<br><a href="#-the-process--how-this-came-together"><b>The Process</b></a></td>
-  </tr>
-  <tr>
     <td align="center">📊<br><a href="#-dataset-at-a-glance"><b>Dataset at a Glance</b></a></td>
     <td align="center">🧭<br><a href="#-methodology--section-by-section"><b>Methodology</b></a></td>
     <td align="center">💡<br><a href="#-key-insights"><b>Key Insights</b></a></td>
@@ -36,8 +34,6 @@
     <td align="center">🔥<br><a href="#-correlation-deep-dive"><b>Correlation Deep-Dive</b></a></td>
     <td align="center">🏢<br><a href="#-business-intelligence--future-outlook"><b>Business Intelligence & Outlook</b></a></td>
     <td align="center">📸<br><a href="#-visual-gallery"><b>Visual Gallery</b></a></td>
-  </tr>
-  <tr>
     <td align="center">🧠<br><a href="#-skills-applied"><b>Skills Applied</b></a></td>
     <td align="center">🚀<br><a href="#-about-me"><b>About Me</b></a></td>
     <td align="center">📫<br><a href="#-lets-connect"><b>Let's Connect</b></a></td>
