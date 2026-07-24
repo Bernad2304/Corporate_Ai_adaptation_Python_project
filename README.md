@@ -5,7 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F7&center=true&vCenter=true&width=750&lines=200%2C000+Company-Year+Records+Analyzed;Raw+Data+%E2%86%92+Cleaned+%E2%86%92+Explored+%E2%86%92+Visualized+%E2%86%92+Reported;Built+End-to-End+in+Python+%7C+Pandas+%7C+Seaborn+%7C+Plotly;A+Business+Intelligence+Story%2C+Not+Just+Code" alt="Typing SVG" />
 
-<img src="https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas&logoColor=white">
 <img src="https://img.shields.io/badge/NumPy-Vectorized%20Math-013243?logo=numpy&logoColor=white">
 <img src="https://img.shields.io/badge/Matplotlib-Plotting-11557c">
