@@ -208,9 +208,6 @@ Looking forward, this analysis is a foundation, not an end point. The natural ne
 
 *A four-panel grid comparing automation rate, maturity score, training hours, and deployment count side by side — an efficient way to sanity-check four variables in the space of one.*
 
-### 1️⃣2️⃣ Interactive Adoption Trend by Industry *(inside the notebook)*
-*A hoverable Plotly version of the industry trend chart, letting anyone exploring the notebook isolate individual industries and inspect exact values — available live inside `Corporate_AI_Adoption_Analysis.ipynb`.*
-
 ---
 
 ## 🧠 Skills Applied
