@@ -241,7 +241,7 @@ My approach is simple: **clean before I visualize, question the data before I tr
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Bernad2304-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bernad2304)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bernad%20Meckenzi%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernad-meckenzi-s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bernad%20Meckenzi%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernad-meckenzi-s-377646329/)
 
 ⭐ **If this project helped you understand a real end-to-end EDA workflow, a star would mean a lot.**
 
